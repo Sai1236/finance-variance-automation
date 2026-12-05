@@ -1,0 +1,4 @@
+outputs/
+finance.duckdb
+__pycache__/
+~$*.xlsx
