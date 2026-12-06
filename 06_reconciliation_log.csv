@@ -1,0 +1,9 @@
+step,row_count,amount_total,note,Expected,Difference,Result
+01_raw_ledger,1970,2742049.46,,2742049.46,0,PASS
+02_after_exact_dedup,1950,2698601.57,"removed 20 exact duplicate rows ($43,447.89)",,,
+03_posted_only,1737,2403766.3,"excluded 213 Pending/Void rows ($294,835.27)",,,
+04_mapped_clean,1725,2383576.83,12 unmapped rows sent to exceptions,,,
+05_exceptions,12,20189.47,,,,
+CHECK_posted_equals_clean_plus_exceptions,,0,PASS,,,
+06_month_2026-03_actual_total_SQL,286,409032.85,compare to Excel pivot + SQL,409032.85,0,PASS
+06_month_2026-03_actual_total_Python,286,409032.85,,409032.85,0,PASS
